@@ -9,4 +9,5 @@ The name:
 "Zoxenpher" is derived from z, "oxen" and "pher" from "gopher".
 as such its pronounced: "zzz-ox-en-fer"
 
+the cybernetic gopher mascot, is also referred to as the "Zoxenpher"
 
