@@ -1,5 +1,17 @@
 # Zoxenpher
-![Zoxenpher icon](https://github.com/ThomasTheSpaceFox/SPGopher/blob/master/vgop/icon90.png)
+![Zoxenpher icon](https://github.com/ThomasTheSpaceFox/Zoxenpher/blob/master/vgop/icon90.png)
+
+A gopherspace client.
+
+## Features:
+- Integrated help system.
+- web browser launch functionality for web URLs (type 'h')
+- Inline images, with image viewer.
+- sound type support.
+- bookmarks
+- per-window navigation history.
+- menu item URLs shown in status area upon hover.
+- graphical gopher type icons. With special icons for server root of current server, and selectors on remote servers.
 
 
 Zoxenpher is written in python, and aside from pygame, uses its own libgop gopher library,
