@@ -11,5 +11,5 @@ Zoxenpher is a portable application. They each will need a copy of Zoxenpher tha
 ### Q: Any special requirements when running it?
 Just one: THE ZOXENPHER DIRECTORY MUST BE ITS WORKING PATH.
 
-### Q: What does 'zoxenpher directory' mean?
-the directory where zoxenpher.py is. note: the 'usr', 'vgop' and 'libzoxphr' directories MUST BE IN THE SAME LOCATION.
+### Q: What does `zoxenpher directory` mean?
+the directory where `zoxenpher.py` is. note: the `usr`, `vgop` and `libzoxphr` directories MUST BE IN THE SAME LOCATION AS `zoxenpher.py`. Otherwise `zoxenpher.py` wont even start.
