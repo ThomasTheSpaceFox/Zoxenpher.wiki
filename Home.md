@@ -4,6 +4,7 @@
 A gopherspace client.
 
 ## Features:
+- retro desktop styled UI, complete with taskbar and windows.
 - Integrated help system.
 - web browser launch functionality for web URLs (type 'h')
 - Inline images, with image viewer.
