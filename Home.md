@@ -1,5 +1,5 @@
 # Zoxenpher
-![Zoxenpher icon](https://github.com/ThomasTheSpaceFox/Zoxenpher/blob/master/vgop/icon90.png)
+![Zoxenpher icon](https://github.com/ThomasTheSpaceFox/Zoxenpher/blob/master/vgop/gfx/icon90.png)
 
 A gopherspace client.
 
